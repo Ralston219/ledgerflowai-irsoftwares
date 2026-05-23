@@ -1,0 +1,77 @@
+LedgerFlow — Personal Use License Agreement
+Project Reference: IRS-2026-LF-002
+License Date: 2026-05-23
+Licensor: IR Softwares (irsoftwares.in) — MSME UDYAM-TN-37-0055088
+Licensee: Sam Yesudas
+
+================================================================================
+1. GRANT OF LICENSE
+================================================================================
+Subject to the terms below, IR Softwares grants Sam Yesudas a perpetual,
+non-transferable, non-exclusive license to use the LedgerFlow source code
+and binaries STRICTLY for the Client's own personal microfinance collection
+operations.
+
+================================================================================
+2. PERMITTED USE
+================================================================================
+  ✓ Run the platform for the Client's own daily collection operations.
+  ✓ Add the Client's own staff as users under the agreed plan limits.
+  ✓ Generate reports, exports, and backups for the Client's internal records.
+  ✓ Request bug fixes within the 3-month support window or via paid support.
+
+================================================================================
+3. PROHIBITED USE (Without Written Consent from IR Softwares)
+================================================================================
+  ✗ Reselling, redistributing, or sublicensing the software in any form.
+  ✗ Operating LedgerFlow as a SaaS / hosted service for third parties.
+  ✗ Deploying clones, white-labels, or derivative works for commercial purposes.
+  ✗ Removing, altering, or obscuring license headers, copyright notices,
+    or branding from the source code.
+  ✗ Sharing the source code with persons outside the Client's organization
+    without IR Softwares' written approval.
+
+================================================================================
+4. COMMERCIAL LICENSING
+================================================================================
+For commercial use (resale, SaaS deployment, white-labeling, etc.):
+  • Base price: 15× the original development cost (Rs. 3,08,970)
+  • Custom feature additions: at cost
+  • Project management fee: 25% of total
+  • Contact: hello@irsoftwares.in
+
+================================================================================
+5. INTELLECTUAL PROPERTY
+================================================================================
+The source code, design patterns, and all derivative works remain the
+intellectual property of IR Softwares. The GitHub repository at
+github.com/Ralston219/ledgerflowai is owned in perpetuity by IR Softwares.
+
+================================================================================
+6. ENFORCEMENT
+================================================================================
+Violations may result in:
+  • Immediate termination of this license
+  • Liquidated damages of Rs. 3,08,970
+  • Legal proceedings under:
+      - Indian Contract Act 1872
+      - Copyright Act 1957
+      - IT Act 2000
+      - Trade Marks Act 1999
+  • Jurisdiction: Chennai, Tamil Nadu, India
+
+================================================================================
+7. SURVIVAL
+================================================================================
+Sections 3 (Prohibited Use), 4 (Commercial Licensing), 5 (IP), and 6 (Enforcement)
+survive any termination of this License.
+
+================================================================================
+By using, copying, or modifying this software, the Licensee acknowledges they
+have read, understood, and agree to be bound by all terms of this License.
+
+For full terms see LedgerFlow_Final_Closing_Agreement.docx (binding).
+================================================================================
+
+IR Softwares — Trusted. Transparent. Technical.
+2026-05-23
